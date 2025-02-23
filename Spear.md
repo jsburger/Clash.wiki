@@ -30,6 +30,7 @@ Jab is a treasure enchantment which swaps out the charge time for the spear's st
 
 
 # Variants
+The spear has a few variants which share its stab mechanics and enchantments.
 ## Billhook
 The Billhook is a variant of the spear which charges slightly faster and has the unique property of pulling the target towards you.
 
