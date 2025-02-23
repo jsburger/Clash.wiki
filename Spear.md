@@ -28,12 +28,6 @@ Agility makes the player perform a short dash when starting to charge the spear.
 ### Jab
 Jab is a treasure enchantment which swaps out the charge time for the spear's stab for a cooldown and a movement speed penalty after using it. You can still hold the button to hold the stab attack, but there is no charge time so it is always fully charged. This enchantment is mostly intended for PvP purposes and is more a design experiment than anything, hence its treasure status.
 
-## Developer Thoughts
-I generally want the spear to feel like a "finesse" weapon, which emphasises some sort of spacing and planning over brute force. This is why the damage output is so low. Though to be realistic, I think this is generally a failed idea which doesn't play out well in Minecraft. To fix it, I've been thinking of a new enchantment which gives +1 damage every time you hit something with the spear, up to the level of the enchantment (probably 5), for a short time. This would allow some synergy with Flurry (which is generally pretty bad because it messes with crit jump timing) and would allow for some silly damage if you manage to pull back and hit with Sweet Spot (theoretically 30 base damage ((5 + 5) * 1.5 * 2)).
-
-I also don't know what to do about not being able to use shields at the same time. I think it's a major weakness which I can't really interact with.
-
-Other than those issues, I quite like the spear. I think it is executed pretty well and manages to be interesting without being distracting.
 
 # Variants
 ## Billhook
@@ -56,3 +50,10 @@ The Echoing Spear is another spear variant which has vastly increased stab range
 The echo spear's stab attack has huge range, and sends the target and user flying in opposing directions. Be careful with this thing.
 
 Of note: Technically, Sweet Spot procs when an attack lands within 2.5 blocks of the maximum range of the stab. For normal spears this is the entire bonus attack range, so I simplified the explanation earlier. Sweet Spot does work, but it is significantly harder to land with this spear variant.
+
+# Developer Thoughts
+I generally want the spear to feel like a "finesse" weapon, which emphasises some sort of spacing and planning over brute force. This is why the damage output is so low. Though to be realistic, I think this is generally a failed idea which doesn't play out well in Minecraft. To fix it, I've been thinking of a new enchantment which gives +1 damage every time you hit something with the spear, up to the level of the enchantment (probably 5), for a short time. This would allow some synergy with Flurry (which is generally pretty bad because it messes with crit jump timing) and would allow for some silly damage if you manage to pull back and hit with Sweet Spot (theoretically 30 base damage ((5 + 5) * 1.5 * 2)).
+
+I also don't know what to do about not being able to use shields at the same time. I think it's a major weakness which I can't really interact with.
+
+Other than those issues, I quite like the spear. I think it is executed pretty well and manages to be interesting without being distracting.
