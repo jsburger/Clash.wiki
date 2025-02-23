@@ -34,3 +34,25 @@ I generally want the spear to feel like a "finesse" weapon, which emphasises som
 I also don't know what to do about not being able to use shields at the same time. I think it's a major weakness which I can't really interact with.
 
 Other than those issues, I quite like the spear. I think it is executed pretty well and manages to be interesting without being distracting.
+
+# Variants
+## Billhook
+The Billhook is a variant of the spear which charges slightly faster and has the unique property of pulling the target towards you.
+
+![image](https://github.com/user-attachments/assets/9c855452-e9b8-4e23-ae7f-eb25042847ce)
+
+Maintaining the tradition of weapons that only use one tripwire hook to craft.
+
+The minimum charge time is 2 ticks shorter than the normal spear, and the max charge time is 4 ticks shorter.
+
+The way the knockback works is a little strange. When you hit something normal knockback is applied, and then the target's momentum is redirected towards you. There is no vertical force applied, for that you'll need a fishing rod.
+## Echoing Spear
+The Echoing Spear is another spear variant which has vastly increased stab range with some explosive knockback.
+
+![image](https://github.com/user-attachments/assets/dee5612d-5312-46e5-b86a-349cfe6f44c2)
+
+![image](https://github.com/user-attachments/assets/2c3e5b5a-3f8f-4067-b2d0-75d0028bbb25)
+
+The echo spear's stab attack has huge range, and sends the target and user flying in opposing directions. Be careful with this thing.
+
+Of note: Technically, Sweet Spot procs when an attack lands within 2.5 blocks of the maximum range of the stab. For normal spears this is the entire bonus attack range, so I simplified the explanation earlier. Sweet Spot does work, but it is significantly harder to land with this spear variant.
