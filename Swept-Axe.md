@@ -20,13 +20,18 @@ When hitting 3 or more mobs with a sweeping attack, there will be a screenshake 
 ### Vanilla Enchantments
 The swept axe can receive all damage enchantments from vanilla (Sharpness, Smite, etc), Looting, Unbreaking, and Mending in addition to its unique enchantments.
 ### Butchery
-This is a damage enchantment which increases damage dealt to pig-like entites (for datapack makers, this is #clash:porky_entities). Damage is increased by 15% for each level. In addition, each level adds a 50% chance to drop a porkchop when killing affected entities. These extra pork chops are identified with a small particle effect.
+This is a damage enchantment which increases damage dealt to pig-like entites (for datapack makers, this is #clash:porky_entities). Damage is increased by 15% for each level, which is different from normal damage enchantments, usually giving a flat damage bonus. For most purposes you can assume the axe does +1 damage for each level though.
+
+In addition, each level adds a 50% chance to drop a porkchop when killing affected entities. These extra pork chops are identified with a small particle effect.
+
 This is an uncommon enchantment with 4 levels, and is incompatible with other damage enchantments.
 ### Rampage
 This enchantment increases attack speed for a short duration after killing an enemy. This buff stacks and resets its duration each time you get a kill. The effect duration starts at 30 ticks (1.5 seconds) and is increased by 20 ticks for each level of the enchantment. Attack speed gets faster with each stack of the effect.
+
 This is a rare enchantment with 3 levels.
 ### Retalitation
 Retaliation makes the user do more damage after being attacks. If you are holding the axe, taking damage grants you one stack of Retaliation for 20 seconds. This effect deals +2 damage per level and all stacks are consumed once an attack is landed.
+
 This is a common enchantment with 4 levels.
 
 # Developer Thoughts
