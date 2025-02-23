@@ -29,7 +29,7 @@ This is an uncommon enchantment with 4 levels, and is incompatible with other da
 This enchantment increases attack speed for a short duration after killing an enemy. This buff stacks and resets its duration each time you get a kill. The effect duration starts at 30 ticks (1.5 seconds) and is increased by 20 ticks for each level of the enchantment. Attack speed gets faster with each stack of the effect.
 
 This is a rare enchantment with 3 levels.
-### Retalitation
+### Retaliation
 Retaliation makes the user do more damage after being attacks. If you are holding the axe, taking damage grants you one stack of Retaliation for 20 seconds. This effect deals +2 damage per level and all stacks are consumed once an attack is landed.
 
 This is a common enchantment with 4 levels.
