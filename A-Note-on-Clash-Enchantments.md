@@ -1,0 +1,1 @@
+All enchantments added by Clash can NOT be acquired by enchanting books. I did this out of consideration for anyone who actually does book enchanting, since almost all of the enchantments only go on one item. I figured it would be annoying to have a dozen Flurry 2 books lying around when you don't intend to use the Spear at all.
