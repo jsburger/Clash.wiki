@@ -1,0 +1,36 @@
+## Intro
+The Spear is Clash's first "two handed" weapon, featuring a left click attack and an ability when right click is held. In the spear's case, it allows the player to charge up a stabbing attack with extended reach.
+
+![image](https://github.com/user-attachments/assets/75611784-9fba-4827-8e0e-c42e6de85bee)
+
+![image](https://github.com/user-attachments/assets/d86e9b40-5cd9-4afa-a6ed-1b85d7f4d91e)
+
+
+## Mechanics
+The spear's normal attacking stats are somewhat paltry, dealing damage of a stone sword, but with a substantially increased swing speed.
+
+The right click attack takes a small amount of time to charge (10 ticks), and crits when fully charged (14 ticks). You can tell it will crit when the spear starts pulling backwards in the charge animation. The charge can be held as long as you want, and you can start charging regardless of attack cooldown.
+
+Your attack range will be increased for the stab attack, as indicated by the tooltip. For survival mode players, the 2.5 block increase represents almost doubled attack range. The stab's knockback increases linearly as it charges.
+
+Due to the stab being a right click input, you can use it from the offhand. Though you cannot use torches or shields while using it in your mainhand either.
+
+## Enchantments
+### Vanilla Enchantments
+The spear has access to Looting, Impaling, Unbreaking, and Mending in addition to its own enchantments.
+### Flurry
+Flurry increases the spear's swing speed by .2 per level and reduces minimum stab charge time by 1 tick per level (charge time to crit is unchanged).
+It is the most common spear enchantment and has 3 levels.
+### Sweet Spot
+Sweet Spot doubles the spear's stab damage when the attack lands outside of the player's normal attack range. This is indicated by particles bursting from the target. This is a rare enchantment and has 1 level.
+### Agility
+Agility makes the player perform a short dash when starting to charge the spear. Doing so places the spear on a short cooldown, but the stab can still be performed as long as you keep holding the button. The dash goes in the direction that the player is already moving, or backwards if the player is standing still. If the player is in the air, the dash will also send you downwards. This is a rare enchantment and has 1 level.
+### Jab
+Jab is a treasure enchantment which swaps out the charge time for the spear's stab for a cooldown and a movement speed penalty after using it. You can still hold the button to hold the stab attack, but there is no charge time so it is always fully charged. This enchantment is mostly intended for PvP purposes and is more a design experiment than anything, hence its treasure status.
+
+## Developer Thoughts
+I generally want the spear to feel like a "finesse" weapon, which emphasises some sort of spacing and planning over brute force. This is why the damage output is so low. Though to be realistic, I think this is generally a failed idea which doesn't play out well in Minecraft. To fix it, I've been thinking of a new enchantment which gives +1 damage every time you hit something with the spear, up to the level of the enchantment (probably 5), for a short time. This would allow some synergy with Flurry (which is generally pretty bad because it messes with crit jump timing) and would allow for some silly damage if you manage to pull back and hit with Sweet Spot (theoretically 30 base damage ((5 + 5) * 1.5 * 2)).
+
+I also don't know what to do about not being able to use shields at the same time. I think it's a major weakness which I can't really interact with.
+
+Other than those issues, I quite like the spear. I think it is executed pretty well and manages to be interesting without being distracting.
