@@ -35,7 +35,7 @@ Retaliation makes the user do more damage after being attacks. If you are holdin
 This is a common enchantment with 4 levels.
 
 # Developer Thoughts
-The Swept Axe was conceived a very long time ago, so I don't fully recall what inspired it. When I finally got around to making it, I went for an aggressive, barbarian sort of feeling. I wanted the axe to feel brutal. I think it mostly worked, though I find it somewhat uninteresting.
+The Swept Axe was conceived a very long time ago (early 2021), so I don't fully recall what inspired it. When I finally got around to making it, I went for an aggressive, barbarian sort of feeling. I wanted the axe to feel brutal. I think it mostly worked, though I find it somewhat uninteresting.
 
 For the longest time, it wasn't able to get sharpness, out of fear that the sweep attack would trivialize most combat scenarios if it did any more damage. To be honest, I think it feels underwhelming to use even with them due to the swing speed. But increasing it would pose some balance issues. Maybe the whole thing needs retuning and some sort of new enchantment I can't think of right now, maybe it's only a few tweaks away from being fine.
 
