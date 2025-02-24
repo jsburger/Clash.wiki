@@ -7,6 +7,8 @@ The Rod of Gales is a utility item which allows the player to launch themselves 
 The Rod of Gales is charged up, and on release the player is launched towards whatever direction they were looking.
 This takes durability and costs a small amount of hunger.
 
+The rod won't launch the player unless they are standing on the ground. Swimming does not count, though you can do it from the bottom of a body of water.
+
 ## Enchantments
 ### Vanilla Enchantments
 Unbreaking, Mending, Fire Aspect, and Knockback
